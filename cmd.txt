@@ -1,0 +1,23 @@
+Organização para criação da aplicação:
+
+- Criar o projeto nest
+- Abrir com o VScode
+- Apagar o controller e o service do app 
+- Ajustar o module
+- Instalar as dependencias/pacotes: 
+npm install @nestjs/axios axios
+- Criar o módulo, controller e service de endereco
+- Configurar o module
+- Criar o service
+- Criar o controller
+- Testar no Thunder Client com:
+cep válido: GET http://localhost:3000/endereco/01001000, inválido: GET http://localhost:3000/endereco/123 e incorreto: GET http://localhost:3000/endereco/99999999
+
+Partir para a construção do frontend
+- Fazer a liveração do cors
+- Criar a pasta frontend (index, style e script)
+- Fazer o html
+- Fazer o css
+- Fazer o js
+
+Rodar o front e fazer os testes.
